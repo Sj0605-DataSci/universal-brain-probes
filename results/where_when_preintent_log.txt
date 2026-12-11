@@ -1,0 +1,10 @@
+  m = np.nanmean(x, 0)
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  rm = np.nanmean(R, 0)
+overt           n=9 (sub-1,sub-2,sub-3,sub-4,sub-5,sub-6,sub-7,sub-8,sub-9)  r@-0.5..0: ubm 0.430 [0.228,0.631]  raw 0.383  | peak ubm 0.677 at +1.00s  | where max r 0.348 (128 ch > 0)
+  m = np.nanmean(x, 0)
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  rm = np.nanmean(R, 0)
+minimallyovert  n=9 (sub-1,sub-2,sub-3,sub-4,sub-5,sub-6,sub-7,sub-8,sub-9)  r@-0.5..0: ubm 0.071 [-0.108,0.250]  raw 0.112  | peak ubm 0.206 at +4.00s  | where max r 0.108 (75 ch > 0)
+covert          n=9 (sub-1,sub-2,sub-3,sub-4,sub-5,sub-6,sub-7,sub-8,sub-9)  r@-0.5..0: ubm 0.505 [0.321,0.689]  raw 0.372  | peak ubm 0.602 at +1.25s  | where max r 0.481 (128 ch > 0)
+saved figs/where_when_preintent.png

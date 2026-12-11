@@ -1,0 +1,4 @@
+  m = np.nanmean(maps, 0)  # (T, C)
+  um = np.nanmean(ww["when_ubm"], 0)
+  rm = np.nanmean(ww["when_raw"], 0)
+saved /home/sanyam-0605/Desktop/sanyam_projects/eeg-intent/scripts/../figs/video_overt.mp4 89 frames

@@ -1,0 +1,8 @@
+.venv/
+data/
+cache/
+figs/frames_*/
+__pycache__/
+*.log
+fetch.log
+figs/metaviz_test.png

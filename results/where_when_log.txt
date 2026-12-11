@@ -1,0 +1,4 @@
+overt           n=7 (sub-1,sub-2,sub-3,sub-4,sub-5,sub-6,sub-7)  r@-0.5..0: ubm 0.346 [0.157,0.535]  raw 0.239  | peak ubm 0.478 at +0.75s  | where max r 0.203 (128 ch > 0)
+minimallyovert  n=7 (sub-1,sub-2,sub-3,sub-4,sub-5,sub-6,sub-7)  r@-0.5..0: ubm 0.124 [-0.004,0.252]  raw 0.064  | peak ubm 0.223 at +0.50s  | where max r 0.125 (128 ch > 0)
+covert          n=8 (sub-1,sub-2,sub-3,sub-4,sub-5,sub-6,sub-7,sub-8)  r@-0.5..0: ubm 0.409 [0.281,0.537]  raw 0.261  | peak ubm 0.433 at +0.25s  | where max r 0.324 (128 ch > 0)
+saved figs/where_when.png
